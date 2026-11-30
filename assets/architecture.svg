@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#07101F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B38D3A"/><stop offset="1" stop-color="#E9CF8A"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#D8B25A"/>
+    </marker>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+      .card { fill: #FFFFFF; fill-opacity: .045; stroke: #FFFFFF; stroke-opacity: .12; }
+      .item { fill: #0B1426; stroke: #D8B25A; stroke-opacity: .28; }
+      .h { font-size: 15px; font-weight: 700; fill: #F7F4EC; }
+      .k { font-size: 11px; letter-spacing: 2px; fill: #D8B25A; }
+      .i { font-size: 12.5px; fill: #F7F4EC; fill-opacity: .82; }
+      .flow { stroke-dasharray: 6 6; animation: d 1.2s linear infinite; }
+      @keyframes d { to { stroke-dashoffset: -12; } }
+    </style>
+  </defs>
+  <rect width="1280" height="640" rx="18" fill="url(#bg)"/>
+  <text x="48" y="58" class="t" font-size="24" font-weight="700" fill="#F7F4EC">JURISCAN platform architecture</text>
+  <text x="48" y="84" class="t" font-size="14" fill="#F7F4EC" fill-opacity=".6">From public court data to an explained, auditable decision. Every field keeps its source.</text>
+
+  <!-- columns: x = 48, 290, 532, 774, 1016 ; width 216 -->
+  <g class="t">
+    <!-- 1 Sources -->
+    <rect x="48" y="116" width="216" height="350" rx="14" class="card"/>
+    <text x="68" y="146" class="m k">01 · SOURCES</text>
+    <text x="68" y="172" class="h">Public court data</text>
+    <rect x="64" y="190" width="184" height="46" rx="9" class="item"/><text x="78" y="212" class="i">DataJud / CNJ API</text><text x="78" y="228" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">60 indices</text>
+    <rect x="64" y="246" width="184" height="46" rx="9" class="item"/><text x="78" y="268" class="i">Official precatório lists</text><text x="78" y="284" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">TJs · TRFs</text>
+    <rect x="64" y="302" width="184" height="46" rx="9" class="item"/><text x="78" y="324" class="i">Case movements &amp; capa</text><text x="78" y="340" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">origin + requisition</text>
+    <rect x="64" y="358" width="184" height="46" rx="9" class="item"/><text x="78" y="380" class="i">Third-party legal data</text><text x="78" y="396" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">metered, budget-capped</text>
+
+    <!-- 2 Ingestion -->
+    <rect x="290" y="116" width="216" height="350" rx="14" class="card"/>
+    <text x="310" y="146" class="m k">02 · INGESTION</text>
+    <text x="310" y="172" class="h">Capture pipeline</text>
+    <rect x="306" y="190" width="184" height="46" rx="9" class="item"/><text x="320" y="212" class="i">Celery workers</text><text x="320" y="228" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">Redis broker · retries</text>
+    <rect x="306" y="246" width="184" height="46" rx="9" class="item"/><text x="320" y="268" class="i">Buyer-thesis filters</text><text x="320" y="284" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">class · phase · value</text>
+    <rect x="306" y="302" width="184" height="46" rx="9" class="item"/><text x="320" y="324" class="i">Dedup: one case, one read</text><text x="320" y="340" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">idempotent jobs</text>
+    <rect x="306" y="358" width="184" height="46" rx="9" class="item"/><text x="320" y="380" class="i">PostgreSQL + lineage</text><text x="320" y="396" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">source on every field</text>
+
+    <!-- 3 Intelligence -->
+    <rect x="532" y="116" width="216" height="350" rx="14" fill="#D8B25A" fill-opacity=".07" stroke="#D8B25A" stroke-opacity=".55"/>
+    <text x="552" y="146" class="m k">03 · INTELLIGENCE</text>
+    <text x="552" y="172" class="h">Scoring &amp; AI</text>
+    <rect x="548" y="190" width="184" height="46" rx="9" class="item"/><text x="562" y="212" class="i">Explained score</text><text x="562" y="228" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">per-factor reasons</text>
+    <rect x="548" y="246" width="184" height="46" rx="9" class="item"/><text x="562" y="268" class="i">Predictive engine</text><text x="562" y="284" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">anticipates issuances</text>
+    <rect x="548" y="302" width="184" height="46" rx="9" class="item"/><text x="562" y="324" class="i">Opportunity engine</text><text x="562" y="340" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">conversion score 0–100</text>
+    <rect x="548" y="358" width="184" height="46" rx="9" class="item"/><text x="562" y="380" class="i">JURIS IA (LLM)</text><text x="562" y="396" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">case reading · drafting</text>
+
+    <!-- 4 Agents & QA -->
+    <rect x="774" y="116" width="216" height="350" rx="14" class="card"/>
+    <text x="794" y="146" class="m k">04 · AGENTS &amp; QA</text>
+    <text x="794" y="172" class="h">Trust layer</text>
+    <rect x="790" y="190" width="184" height="46" rx="9" class="item"/><text x="804" y="212" class="i">Operator agent</text><text x="804" y="228" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">plan → approve → run</text>
+    <rect x="790" y="246" width="184" height="46" rx="9" class="item"/><text x="804" y="268" class="i">Independent auditor</text><text x="804" y="284" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">separate code path</text>
+    <rect x="790" y="302" width="184" height="46" rx="9" class="item"/><text x="804" y="324" class="i">Golden set evals</text><text x="804" y="340" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">before/after metrics</text>
+    <rect x="790" y="358" width="184" height="46" rx="9" class="item"/><text x="804" y="380" class="i">Curation integrity gates</text><text x="804" y="396" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">block before delivery</text>
+
+    <!-- 5 Delivery -->
+    <rect x="1016" y="116" width="216" height="350" rx="14" class="card"/>
+    <text x="1036" y="146" class="m k">05 · DELIVERY</text>
+    <text x="1036" y="172" class="h">Where clients act</text>
+    <rect x="1032" y="190" width="184" height="46" rx="9" class="item"/><text x="1046" y="212" class="i">Next.js CRM</text><text x="1046" y="228" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">pipeline · dashboards</text>
+    <rect x="1032" y="246" width="184" height="46" rx="9" class="item"/><text x="1046" y="268" class="i">B2B REST API</text><text x="1046" y="284" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">API keys · quotas</text>
+    <rect x="1032" y="302" width="184" height="46" rx="9" class="item"/><text x="1046" y="324" class="i">Alerts &amp; e-mail</text><text x="1046" y="340" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">daily · watchlists</text>
+    <rect x="1032" y="358" width="184" height="46" rx="9" class="item"/><text x="1046" y="380" class="i">Qualified exports</text><text x="1046" y="396" class="m" font-size="10" fill="#D8B25A" fill-opacity=".8">spreadsheets · links</text>
+  </g>
+
+  <!-- connectors -->
+  <g stroke="#D8B25A" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M266 291H286" class="flow"/>
+    <path d="M508 291H528" class="flow"/>
+    <path d="M750 291H770" class="flow"/>
+    <path d="M992 291H1012" class="flow"/>
+  </g>
+
+  <!-- cross-cutting -->
+  <g class="t">
+    <rect x="48" y="490" width="1184" height="110" rx="14" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <text x="68" y="518" class="m k">PLATFORM · CROSS-CUTTING</text>
+    <g font-size="13" fill="#F7F4EC">
+      <rect x="68" y="534" width="210" height="46" rx="10" class="item"/><text x="173" y="562" text-anchor="middle">Security &amp; LGPD</text>
+      <rect x="292" y="534" width="210" height="46" rx="10" class="item"/><text x="397" y="562" text-anchor="middle">Audit log &amp; data lineage</text>
+      <rect x="516" y="534" width="210" height="46" rx="10" class="item"/><text x="621" y="562" text-anchor="middle">Observability (Sentry)</text>
+      <rect x="740" y="534" width="210" height="46" rx="10" class="item"/><text x="845" y="562" text-anchor="middle">Billing &amp; plan quotas</text>
+      <rect x="964" y="534" width="248" height="46" rx="10" class="item"/><text x="1088" y="562" text-anchor="middle">Docker · Railway · 2,200+ tests</text>
+    </g>
+  </g>
+</svg>

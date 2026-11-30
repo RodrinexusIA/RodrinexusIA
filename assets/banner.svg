@@ -1,24 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0B1426"/>
-      <stop offset="0.6" stop-color="#13233F"/>
-      <stop offset="1" stop-color="#B38D3A"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B16"/>
+      <stop offset="0.55" stop-color="#0B1426"/>
+      <stop offset="1" stop-color="#14264A"/>
     </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B38D3A"/>
+      <stop offset="1" stop-color="#E9CF8A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#D8B25A" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D8B25A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
     <style>
-      .t { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .fade { opacity: 0; animation: f 1.2s ease-out forwards; }
-      .d2 { animation-delay: .4s; }
-      .d3 { animation-delay: .8s; }
-      @keyframes f { to { opacity: 1; } }
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .in { opacity: 0; animation: in .9s ease-out forwards; }
+      .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .55s; } .d4 { animation-delay: .75s; }
+      @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      .pulse { animation: p 2.6s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
     </style>
   </defs>
-  <path d="M0 0H1200V185C1050 225 900 150 750 175C600 200 450 240 300 205C180 178 80 190 0 210Z" fill="url(#bg)"/>
-  <g stroke="#D8B25A" stroke-opacity=".18" fill="none">
-    <circle cx="1080" cy="60" r="90"/>
-    <circle cx="1080" cy="60" r="130"/>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glow)"/>
+
+  <!-- network: sources to engine -->
+  <g stroke="#D8B25A" stroke-opacity=".35" stroke-width="1.2" fill="none">
+    <path d="M880 70 C960 90 990 150 1050 170"/>
+    <path d="M860 170 C930 170 980 170 1050 170"/>
+    <path d="M880 270 C960 250 990 190 1050 170"/>
+    <path d="M1050 170 C1110 140 1150 110 1200 95"/>
+    <path d="M1050 170 C1120 170 1160 170 1210 170"/>
+    <path d="M1050 170 C1110 200 1150 230 1200 245"/>
   </g>
-  <text x="600" y="92" text-anchor="middle" class="t fade" font-size="46" font-weight="700" fill="#F7F4EC">Rodrigo Fabrício Velozo</text>
-  <text x="600" y="132" text-anchor="middle" class="t fade d2" font-size="20" fill="#D8B25A" letter-spacing="1">Founder &amp; Applied AI Engineer @ JURISCAN</text>
-  <text x="600" y="162" text-anchor="middle" class="t fade d3" font-size="14" fill="#F7F4EC" fill-opacity=".7" letter-spacing="2">AI OVER BRAZILIAN COURT DATA · 60 DATAJUD/CNJ INDICES</text>
+  <g fill="#0B1426" stroke="#D8B25A" stroke-width="1.5">
+    <circle cx="880" cy="70" r="6"/><circle cx="860" cy="170" r="6"/><circle cx="880" cy="270" r="6"/>
+    <circle cx="1200" cy="95" r="6"/><circle cx="1210" cy="170" r="6"/><circle cx="1200" cy="245" r="6"/>
+  </g>
+  <circle cx="1050" cy="170" r="34" fill="#0B1426" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="1050" cy="170" r="46" fill="none" stroke="#D8B25A" stroke-opacity=".3" class="pulse"/>
+  <text x="1050" y="166" text-anchor="middle" class="m" font-size="11" fill="#E9CF8A">AI</text>
+  <text x="1050" y="181" text-anchor="middle" class="m" font-size="9" fill="#F7F4EC" fill-opacity=".7">ENGINE</text>
+  <g class="m" font-size="10" fill="#F7F4EC" fill-opacity=".55">
+    <text x="868" y="54" text-anchor="end">DataJud/CNJ</text>
+    <text x="846" y="174" text-anchor="end">official lists</text>
+    <text x="868" y="292" text-anchor="end">case movements</text>
+    <text x="1214" y="80">score</text>
+    <text x="1224" y="174">API</text>
+    <text x="1214" y="266">CRM</text>
+  </g>
+
+  <!-- identity -->
+  <g class="in">
+    <rect x="64" y="58" width="6" height="22" rx="2" fill="url(#gold)"/>
+    <text x="82" y="75" class="m" font-size="13" letter-spacing="3" fill="#D8B25A">FOUNDER &amp; APPLIED AI ENGINEER · JURISCAN</text>
+  </g>
+  <text x="62" y="140" class="t in d1" font-size="54" font-weight="700" fill="#F7F4EC">Rodrigo Fabrício Velozo</text>
+  <text x="64" y="182" class="t in d2" font-size="21" fill="#F7F4EC" fill-opacity=".78">Explainable AI over Brazilian court data, built end to end.</text>
+
+  <!-- proof pills -->
+  <g class="in d3 t" font-size="13" font-weight="600">
+    <rect x="64" y="226" width="170" height="36" rx="18" fill="#FFFFFF" fill-opacity=".06" stroke="#D8B25A" stroke-opacity=".45"/>
+    <text x="149" y="249" text-anchor="middle" fill="#F7F4EC">60 court indices</text>
+    <rect x="246" y="226" width="196" height="36" rx="18" fill="#FFFFFF" fill-opacity=".06" stroke="#D8B25A" stroke-opacity=".45"/>
+    <text x="344" y="249" text-anchor="middle" fill="#F7F4EC">2,200+ automated tests</text>
+    <rect x="454" y="226" width="212" height="36" rx="18" fill="#FFFFFF" fill-opacity=".06" stroke="#D8B25A" stroke-opacity=".45"/>
+    <text x="560" y="249" text-anchor="middle" fill="#F7F4EC">Agents with human approval</text>
+    <rect x="678" y="226" width="140" height="36" rx="18" fill="#FFFFFF" fill-opacity=".06" stroke="#D8B25A" stroke-opacity=".45"/>
+    <text x="748" y="249" text-anchor="middle" fill="#F7F4EC">LGPD by design</text>
+  </g>
+  <text x="64" y="304" class="m in d4" font-size="12" fill="#F7F4EC" fill-opacity=".45">Python · FastAPI · Celery · PostgreSQL · Redis · Next.js · Docker · Brasília, Brazil</text>
 </svg>

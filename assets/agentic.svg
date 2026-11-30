@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#07101F"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#D8B25A"/>
+    </marker>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+      .step { fill: #FFFFFF; fill-opacity: .045; stroke: #FFFFFF; stroke-opacity: .14; }
+      .gate { fill: #D8B25A; fill-opacity: .1; stroke: #D8B25A; stroke-opacity: .7; }
+      .n { font-size: 11px; letter-spacing: 2px; fill: #D8B25A; }
+      .h { font-size: 15px; font-weight: 700; fill: #F7F4EC; }
+      .s { font-size: 12px; fill: #F7F4EC; fill-opacity: .72; }
+      .flow { stroke-dasharray: 6 6; animation: d 1.2s linear infinite; }
+      @keyframes d { to { stroke-dashoffset: -12; } }
+    </style>
+  </defs>
+  <rect width="1280" height="400" rx="18" fill="url(#bg)"/>
+  <text x="48" y="58" class="t" font-size="24" font-weight="700" fill="#F7F4EC">Agentic operations, with guardrails</text>
+  <text x="48" y="84" class="t" font-size="14" fill="#F7F4EC" fill-opacity=".6">An operator agent turns a request in Portuguese into a curated lot. It plans first, spends only after approval, and a separate auditor checks the result.</text>
+
+  <!-- steps: width 176, gap 26, x from 48 -->
+  <g class="t">
+    <rect x="48" y="124" width="176" height="150" rx="14" class="step"/>
+    <text x="66" y="152" class="m n">01 REQUEST</text>
+    <text x="66" y="178" class="h">Plain-language ask</text>
+    <text x="66" y="202" class="s">"TRF6, INSS,</text><text x="66" y="218" class="s">R$150–700k, paid,</text><text x="66" y="234" class="s">20 creditors"</text>
+
+    <rect x="250" y="124" width="176" height="150" rx="14" class="step"/>
+    <text x="268" y="152" class="m n">02 PLAN</text>
+    <text x="268" y="178" class="h">Read-only tools</text>
+    <text x="268" y="202" class="s">Official lists, case</text><text x="268" y="218" class="s">cover, cached contacts.</text><text x="268" y="234" class="s">Nothing spent yet.</text>
+
+    <rect x="452" y="124" width="176" height="150" rx="14" class="gate"/>
+    <text x="470" y="152" class="m n">03 APPROVE</text>
+    <text x="470" y="178" class="h">Human in the loop</text>
+    <text x="470" y="202" class="s">A person approves the</text><text x="470" y="218" class="s">plan before any paid</text><text x="470" y="234" class="s">call runs.</text>
+
+    <rect x="654" y="124" width="176" height="150" rx="14" class="step"/>
+    <text x="672" y="152" class="m n">04 EXECUTE</text>
+    <text x="672" y="178" class="h">Budget-capped run</text>
+    <text x="672" y="202" class="s">Spend ceilings per</text><text x="672" y="218" class="s">provider. Over the cap,</text><text x="672" y="234" class="s">it pauses and asks.</text>
+
+    <rect x="856" y="124" width="176" height="150" rx="14" class="gate"/>
+    <text x="874" y="152" class="m n">05 AUDIT</text>
+    <text x="874" y="178" class="h">Independent auditor</text>
+    <text x="874" y="202" class="s">Separate code path</text><text x="874" y="218" class="s">re-checks a sample on</text><text x="874" y="234" class="s">official data only.</text>
+
+    <rect x="1058" y="124" width="174" height="150" rx="14" class="step"/>
+    <text x="1076" y="152" class="m n">06 MEASURE</text>
+    <text x="1076" y="178" class="h">Golden set</text>
+    <text x="1076" y="202" class="s">No engine change</text><text x="1076" y="218" class="s">ships without before/</text><text x="1076" y="234" class="s">after numbers.</text>
+  </g>
+  <g stroke="#D8B25A" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M226 199H246" class="flow"/><path d="M428 199H448" class="flow"/><path d="M630 199H650" class="flow"/>
+    <path d="M832 199H852" class="flow"/><path d="M1034 199H1054" class="flow"/>
+  </g>
+
+  <g class="t" font-size="13" fill="#F7F4EC">
+    <rect x="48" y="304" width="1184" height="56" rx="12" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <text x="68" y="337" class="m" font-size="11" letter-spacing="2" fill="#D8B25A">GUARDRAILS</text>
+    <text x="190" y="337">plan-then-act  ·  read-only planning  ·  explicit approval  ·  per-provider spend caps  ·  real tool costs logged  ·  draft, never auto-deliver</text>
+  </g>
+</svg>
