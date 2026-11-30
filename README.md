@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,60:13233F,100:B38D3A&height=210&section=header&text=Rodrigo%20Fabr%C3%ADcio%20Velozo&fontSize=44&fontColor=F7F4EC&fontAlignY=36&desc=Founder%20%26%20Applied%20AI%20Engineer%20%40%20JURISCAN&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Rodrigo Fabrício Velozo — Founder & Applied AI Engineer @ JURISCAN" />
+  <img src="./assets/banner.svg" width="100%" alt="Rodrigo Fabrício Velozo — Founder & Applied AI Engineer @ JURISCAN" />
 </p>
 
 <!-- Typing line -->
@@ -89,5 +89,5 @@ Every field keeps its **origin**, is **checkable**, and has **history**. In lega
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B38D3A,40:13233F,100:0B1426&height=120&section=footer" width="100%" alt="" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B1426"/>
+      <stop offset="0.6" stop-color="#13233F"/>
+      <stop offset="1" stop-color="#B38D3A"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .fade { opacity: 0; animation: f 1.2s ease-out forwards; }
+      .d2 { animation-delay: .4s; }
+      .d3 { animation-delay: .8s; }
+      @keyframes f { to { opacity: 1; } }
+    </style>
+  </defs>
+  <path d="M0 0H1200V185C1050 225 900 150 750 175C600 200 450 240 300 205C180 178 80 190 0 210Z" fill="url(#bg)"/>
+  <g stroke="#D8B25A" stroke-opacity=".18" fill="none">
+    <circle cx="1080" cy="60" r="90"/>
+    <circle cx="1080" cy="60" r="130"/>
+  </g>
+  <text x="600" y="92" text-anchor="middle" class="t fade" font-size="46" font-weight="700" fill="#F7F4EC">Rodrigo Fabrício Velozo</text>
+  <text x="600" y="132" text-anchor="middle" class="t fade d2" font-size="20" fill="#D8B25A" letter-spacing="1">Founder &amp; Applied AI Engineer @ JURISCAN</text>
+  <text x="600" y="162" text-anchor="middle" class="t fade d3" font-size="14" fill="#F7F4EC" fill-opacity=".7" letter-spacing="2">AI OVER BRAZILIAN COURT DATA · 60 DATAJUD/CNJ INDICES</text>
+</svg>
