@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Rodrigo Fabrício Velozo · Founder & Applied AI Engineer @ JURISCAN" />
+  <img src="./assets/banner-white.svg" width="100%" alt="Rodrigo Fabrício Velozo · Founder & Applied AI Engineer @ JURISCAN" />
 </p>
 
 <p align="center">
