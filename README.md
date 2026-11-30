@@ -40,16 +40,9 @@ I designed and built it end to end: data pipeline, AI layer, agents, backend, fr
 
 ## Engineering highlights
 
-| | Capability | What it does | Why it matters |
-|---|---|---|---|
-| 🎯 | **Explained score** | Ranks each case and shows the factors behind the number | Legal buyers do not act on a score they cannot audit |
-| 🔮 | **Predictive engine** | Flags cases likely to be issued soon, with watchlists and alerts | Clients reach the creditor before the market does |
-| 📈 | **Opportunity engine** | Conversion score 0–100 with per-factor reasons, read from case movements | Separates "the data is true" from "this deal will close" |
-| 🤖 | **Operator agent** | Plain-language request to curated lot: plan, approve, run under spend caps | Agent speed with human control over cost and output |
-| 🛡️ | **Independent auditor** | A separate code path re-checks every lot before delivery | The builder never grades its own work |
-| 🧪 | **Golden set** | Claims from clients, official sources and staff, consolidated with evidence | Every engine change is measured before and after |
-| 💬 | **JURIS IA** | LLM assistant for case reading and legal drafting | Turns raw court records into readable answers |
-| 🔎 | **Natural-language search** | Portuguese queries parsed by tested rules, not guessed | The user sees exactly what was understood |
+<p align="center">
+  <img src="./assets/highlights.svg" width="100%" alt="Engineering highlights: explained score, predictive engine, opportunity engine, operator agent, independent auditor, golden set, JURIS IA, natural-language search" />
+</p>
 
 ## Product
 
