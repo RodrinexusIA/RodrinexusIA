@@ -1,89 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#060B16"/><stop offset=".6" stop-color="#0B1426"/><stop offset="1" stop-color="#12213F"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#B38D3A"/><stop offset="1" stop-color="#E9CF8A"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".04"/>
-    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#0B1426" stroke-opacity=".045"/></pattern>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B38D3A"/><stop offset="1" stop-color="#D8B25A"/></linearGradient>
     <style>
       .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
       .m { font-family: 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
-      .card { fill: #FFFFFF; fill-opacity: .05; stroke: #FFFFFF; stroke-opacity: .14; }
-      .row { fill: #0B1426; stroke: #D8B25A; stroke-opacity: .35; }
-      .in { opacity: 0; animation: in .8s ease-out forwards; }
-      .d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .45s; }
-      @keyframes in { to { opacity: 1; } }
-      .flow { stroke-dasharray: 4 6; animation: f 1.4s linear infinite; }
-      @keyframes f { to { stroke-dashoffset: -10; } }
+      .blk { fill: #FFFFFF; stroke: #D9D3C5; }
+      .hot { fill: #FDF5E4; stroke: #D8B25A; }
+      .bt { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0B1426; }
+      .bk { font-family: Consolas, 'Liberation Mono', monospace; font-size: 9px; letter-spacing: 1px; fill: #3B6FD8; }
+      .w { stroke: #0B1426; stroke-opacity: .13; stroke-width: 1; fill: none; }
+      .c { stroke: #B38D3A; stroke-opacity: .55; stroke-width: 1.4; fill: none; stroke-dasharray: 3 5; animation: f 1.6s linear infinite; }
+      @keyframes f { to { stroke-dashoffset: -16; } }
+      .n1 { fill: #FFFFFF; stroke: #0B1426; stroke-width: 1.6; }
+      .n2 { fill: #0B1426; }
+      .n3 { fill: #FFFFFF; stroke: #B38D3A; stroke-width: 2; }
+      .pl { animation: p 2.4s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+      .chip { fill: #FFFFFF; stroke: #D9D3C5; }
     </style>
   </defs>
+  <rect x=".5" y=".5" width="1279" height="419" rx="20" fill="#FBFAF6" stroke="#E4DED0"/>
+  <rect x=".5" y=".5" width="1279" height="419" rx="20" fill="url(#grid)"/>
+  <rect x="40" y="0" width="160" height="4" fill="url(#gold)"/>
 
-  <rect width="1280" height="420" rx="20" fill="url(#bg)"/>
-  <rect width="1280" height="420" rx="20" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1280" height="5" rx="2" fill="url(#gold)"/>
-
-  <!-- left: identity -->
   <g class="t">
-    <text x="56" y="78" class="m in" font-size="16" letter-spacing="4" fill="#D8B25A">FOUNDER · APPLIED AI ENGINEER</text>
-    <text x="54" y="150" class="in d1" font-size="64" font-weight="700" fill="#F7F4EC">Rodrigo Fabrício</text>
-    <text x="54" y="220" class="in d1" font-size="64" font-weight="700" fill="#F7F4EC">Velozo</text>
-    <text x="56" y="266" class="in d2" font-size="24" fill="#F7F4EC" fill-opacity=".82">Explainable AI over Brazilian court data.</text>
-    <text x="56" y="298" class="in d2" font-size="24" fill="#F7F4EC" fill-opacity=".82">Founder of <tspan fill="#E9CF8A" font-weight="700">JURISCAN</tspan>, built end to end.</text>
-
-    <g class="in d3">
-      <rect x="56" y="332" width="152" height="50" rx="10" class="card"/>
-      <text x="74" y="364" font-size="22" font-weight="700" fill="url(#gold)">60</text>
-      <text x="108" y="356" font-size="12" fill="#F7F4EC" fill-opacity=".75">court data</text>
-      <text x="108" y="371" font-size="12" fill="#F7F4EC" fill-opacity=".75">indices</text>
-
-      <rect x="220" y="332" width="176" height="50" rx="10" class="card"/>
-      <text x="238" y="364" font-size="22" font-weight="700" fill="url(#gold)">2,200+</text>
-      <text x="320" y="356" font-size="12" fill="#F7F4EC" fill-opacity=".75">automated</text>
-      <text x="320" y="371" font-size="12" fill="#F7F4EC" fill-opacity=".75">tests</text>
-
-      <rect x="408" y="332" width="176" height="50" rx="10" class="card"/>
-      <text x="426" y="356" font-size="13" font-weight="700" fill="#E9CF8A">Agents with</text>
-      <text x="426" y="372" font-size="13" font-weight="700" fill="#E9CF8A">human approval</text>
-
-      <rect x="596" y="332" width="150" height="50" rx="10" class="card"/>
-      <text x="614" y="356" font-size="13" font-weight="700" fill="#E9CF8A">LGPD</text>
-      <text x="614" y="372" font-size="13" font-weight="700" fill="#E9CF8A">by design</text>
+    <text x="56" y="80" class="m" font-size="14" letter-spacing="4" fill="#3B6FD8">FOUNDER · APPLIED AI ENGINEER</text>
+    <text x="54" y="148" font-size="58" font-weight="700" fill="#0B1426">Rodrigo Fabrício</text>
+    <text x="54" y="212" font-size="58" font-weight="700" fill="#0B1426">Velozo</text>
+    <text x="56" y="256" font-size="22" fill="#0B1426" fill-opacity=".72">Explainable AI over Brazilian court data.</text>
+    <text x="56" y="286" font-size="22" fill="#0B1426" fill-opacity=".72">Founder of <tspan fill="#B38D3A" font-weight="700">JURISCAN</tspan>, built end to end.</text>
+    <g font-size="13">
+      <rect x="56" y="318" width="148" height="44" rx="9" class="chip"/><text x="72" y="346" font-size="20" font-weight="700" fill="#B38D3A">60</text><text x="102" y="338" fill="#0B1426">court data</text><text x="102" y="353" fill="#0B1426">indices</text>
+      <rect x="214" y="318" width="170" height="44" rx="9" class="chip"/><text x="230" y="346" font-size="20" font-weight="700" fill="#B38D3A">2,200+</text><text x="306" y="338" fill="#0B1426">automated</text><text x="306" y="353" fill="#0B1426">tests</text>
+      <rect x="394" y="318" width="146" height="44" rx="9" class="chip"/><text x="410" y="338" font-weight="600" fill="#0B1426">Agents with</text><text x="410" y="353" font-weight="600" fill="#0B1426">human approval</text>
+      <rect x="550" y="318" width="108" height="44" rx="9" class="chip"/><text x="566" y="338" font-weight="600" fill="#0B1426">LGPD</text><text x="566" y="353" font-weight="600" fill="#0B1426">by design</text>
     </g>
+    <text x="56" y="394" class="m" font-size="11" fill="#0B1426" fill-opacity=".45">Python · FastAPI · Celery · PostgreSQL · Redis · Next.js · Docker · Brasília, Brazil</text>
   </g>
 
-  <!-- right: engine card -->
-  <g class="t in d2">
-    <rect x="800" y="48" width="432" height="334" rx="16" class="card"/>
-    <text x="826" y="84" class="m" font-size="13" letter-spacing="3" fill="#D8B25A">THE JURISCAN ENGINE</text>
-    <path d="M846 116V346" stroke="#D8B25A" stroke-opacity=".6" stroke-width="2" class="flow"/>
-
-    <rect x="826" y="100" width="380" height="42" rx="9" class="row"/>
-    <circle cx="846" cy="121" r="9" fill="#0B1426" stroke="#D8B25A" stroke-width="2"/>
-    <text x="868" y="127" font-size="16" font-weight="700" fill="#F7F4EC">Sources</text>
-    <text x="1190" y="127" text-anchor="end" font-size="13" fill="#F7F4EC" fill-opacity=".6">DataJud / CNJ</text>
-
-    <rect x="826" y="152" width="380" height="42" rx="9" class="row"/>
-    <circle cx="846" cy="173" r="9" fill="#0B1426" stroke="#D8B25A" stroke-width="2"/>
-    <text x="868" y="179" font-size="16" font-weight="700" fill="#F7F4EC">Capture</text>
-    <text x="1190" y="179" text-anchor="end" font-size="13" fill="#F7F4EC" fill-opacity=".6">one case, one read</text>
-
-    <rect x="826" y="204" width="380" height="42" rx="9" fill="#D8B25A" fill-opacity=".12" stroke="#D8B25A" stroke-opacity=".8"/>
-    <circle cx="846" cy="225" r="9" fill="#D8B25A"/>
-    <text x="868" y="231" font-size="16" font-weight="700" fill="#F7F4EC">Intelligence</text>
-    <text x="1190" y="231" text-anchor="end" font-size="13" fill="#E9CF8A">explained score</text>
-
-    <rect x="826" y="256" width="380" height="42" rx="9" class="row"/>
-    <circle cx="846" cy="277" r="9" fill="#0B1426" stroke="#D8B25A" stroke-width="2"/>
-    <text x="868" y="283" font-size="16" font-weight="700" fill="#F7F4EC">Agents &amp; audit</text>
-    <text x="1190" y="283" text-anchor="end" font-size="13" fill="#F7F4EC" fill-opacity=".6">plan · approve · check</text>
-
-    <rect x="826" y="308" width="380" height="42" rx="9" class="row"/>
-    <circle cx="846" cy="329" r="9" fill="#0B1426" stroke="#D8B25A" stroke-width="2"/>
-    <text x="868" y="335" font-size="16" font-weight="700" fill="#F7F4EC">Delivery</text>
-    <text x="1190" y="335" text-anchor="end" font-size="13" fill="#F7F4EC" fill-opacity=".6">CRM · API · alerts</text>
+  <!-- engineering panel -->
+  <rect x="702" y="48" width="538" height="328" rx="14" fill="#FFFFFF" stroke="#E4DED0"/>
+  <text x="722" y="80" class="m" font-size="11" letter-spacing="2.5" fill="#3B6FD8">INFERENCE PIPELINE</text>
+  <text x="1220" y="80" text-anchor="end" class="m" font-size="11" letter-spacing="1" fill="#0B1426" fill-opacity=".4">SOURCE → MODEL → DECISION</text>
+  <path d="M722 96H1220" stroke="#E4DED0"/>
+  <g class="m" font-size="9" letter-spacing="1" fill="#0B1426" fill-opacity=".45" text-anchor="middle">
+    <text x="782" y="122">INPUT</text><text x="970" y="122">MODEL</text><text x="1156" y="122">OUTPUT</text>
+  </g>
+  <g class="w"><path d="M890 162L970 142"/><path d="M890 162L970 182"/><path d="M890 162L970 222"/><path d="M890 162L970 262"/><path d="M890 162L970 302"/><path d="M890 202L970 142"/><path d="M890 202L970 182"/><path d="M890 202L970 222"/><path d="M890 202L970 262"/><path d="M890 202L970 302"/><path d="M890 242L970 142"/><path d="M890 242L970 182"/><path d="M890 242L970 222"/><path d="M890 242L970 262"/><path d="M890 242L970 302"/><path d="M890 282L970 142"/><path d="M890 282L970 182"/><path d="M890 282L970 222"/><path d="M890 282L970 262"/><path d="M890 282L970 302"/><path d="M970 142L1050 162"/><path d="M970 142L1050 202"/><path d="M970 142L1050 242"/><path d="M970 142L1050 282"/><path d="M970 182L1050 162"/><path d="M970 182L1050 202"/><path d="M970 182L1050 242"/><path d="M970 182L1050 282"/><path d="M970 222L1050 162"/><path d="M970 222L1050 202"/><path d="M970 222L1050 242"/><path d="M970 222L1050 282"/><path d="M970 262L1050 162"/><path d="M970 262L1050 202"/><path d="M970 262L1050 242"/><path d="M970 262L1050 282"/><path d="M970 302L1050 162"/><path d="M970 302L1050 202"/><path d="M970 302L1050 242"/><path d="M970 302L1050 282"/></g>
+  <g class="c"><path d="M842 167C866 167 866 162 890 162"/><path d="M842 167C866 167 866 202 890 202"/><path d="M842 222C866 222 866 202 890 202"/><path d="M842 222C866 222 866 242 890 242"/><path d="M842 277C866 277 866 242 890 242"/><path d="M842 277C866 277 866 282 890 282"/><path d="M1050 162C1072 162 1072 142 1094 142"/><path d="M1050 202C1072 202 1072 197 1094 197"/><path d="M1050 242C1072 242 1072 252 1094 252"/><path d="M1050 282C1072 282 1072 307 1094 307"/></g>
+  <rect x="722" y="147" width="120" height="40" rx="8" class="blk"/><text x="734" y="164" class="bt">DataJud / CNJ</text><text x="734" y="178" class="bk">60 INDICES</text><rect x="722" y="202" width="120" height="40" rx="8" class="blk"/><text x="734" y="219" class="bt">Official lists</text><text x="734" y="233" class="bk">TJs · TRFs</text><rect x="722" y="257" width="120" height="40" rx="8" class="blk"/><text x="734" y="274" class="bt">Movements</text><text x="734" y="288" class="bk">CASE HISTORY</text><rect x="1094" y="122" width="124" height="40" rx="8" class="blk hot"/><text x="1106" y="139" class="bt">Explained score</text><text x="1106" y="153" class="bk">PER FACTOR</text><rect x="1094" y="177" width="124" height="40" rx="8" class="blk"/><text x="1106" y="194" class="bt">Predictive</text><text x="1106" y="208" class="bk">ISSUANCE ETA</text><rect x="1094" y="232" width="124" height="40" rx="8" class="blk"/><text x="1106" y="249" class="bt">REST API</text><text x="1106" y="263" class="bk">B2B</text><rect x="1094" y="287" width="124" height="40" rx="8" class="blk"/><text x="1106" y="304" class="bt">CRM &amp; alerts</text><text x="1106" y="318" class="bk">DELIVERY</text>
+  <g><circle cx="890" cy="162" r="7" class="n1"/><circle cx="890" cy="202" r="7" class="n1"/><circle cx="890" cy="242" r="7" class="n1"/><circle cx="890" cy="282" r="7" class="n1"/><circle cx="970" cy="142" r="7" class="n2 pl"/><circle cx="970" cy="182" r="7" class="n2 pl"/><circle cx="970" cy="222" r="7" class="n2 pl"/><circle cx="970" cy="262" r="7" class="n2 pl"/><circle cx="970" cy="302" r="7" class="n2 pl"/><circle cx="1050" cy="162" r="7" class="n3"/><circle cx="1050" cy="202" r="7" class="n3"/><circle cx="1050" cy="242" r="7" class="n3"/><circle cx="1050" cy="282" r="7" class="n3"/></g>
+  <path d="M722 342H1220" stroke="#E4DED0"/>
+  <g class="m" font-size="10" fill="#0B1426" fill-opacity=".55">
+    <circle cx="728" cy="358" r="3.5" fill="#B38D3A"/><text x="738" y="362">lineage on every field</text>
+    <circle cx="900" cy="358" r="3.5" fill="#B38D3A"/><text x="910" y="362">golden-set evals</text>
+    <circle cx="1050" cy="358" r="3.5" fill="#B38D3A"/><text x="1060" y="362">audited before delivery</text>
   </g>
 </svg>
