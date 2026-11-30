@@ -85,7 +85,7 @@ Every field keeps its **origin**, is **checkable**, and has **history**. In lega
 
 - ✍️ Writing in public about AI over legal data on [LinkedIn](https://www.linkedin.com/in/rodrigo-fabricio-velozo-63256b37b)
 - 🧪 Building open tools on public Brazilian court data
-- 🇺🇸 Practicing English every day (feedback welcome)
+- 🌎 Practicing English every day (feedback welcome)
 
 <!-- Footer -->
 <p align="center">
