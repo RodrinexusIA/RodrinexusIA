@@ -22,14 +22,9 @@ I'm the founder and only engineer of **[JURISCAN](https://www.juriscan.com.br)**
 
 I designed and built it end to end: data pipeline, AI layer, agents, backend, frontend, billing, security and deploy.
 
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>60</h3><sub>court data indices<br/>(DataJud / CNJ)</sub></td>
-    <td align="center" width="25%"><h3>2,200+</h3><sub>automated tests<br/>in the backend</sub></td>
-    <td align="center" width="25%"><h3>5</h3><sub>engine layers, from<br/>source to delivery</sub></td>
-    <td align="center" width="25%"><h3>1</h3><sub>engineer, end to end<br/>(design to deploy)</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/stats.svg" width="100%" alt="60 court data indices, 2,200+ automated tests, 5 engine layers, 1 engineer from design to deploy" />
+</p>
 
 ## Platform architecture
 
