@@ -8,6 +8,7 @@ Everything is SVG + CSS/SMIL animation, so GitHub renders it with no hosting.
 """
 from __future__ import annotations
 
+import hashlib
 import io
 import os
 import json
@@ -651,16 +652,15 @@ def button(label: str, sub: str, idx: int) -> str:
 
 
 # ---------------------------------------------------------------- README
-def ver(fname: str) -> str:
-    """Content hash in the URL, so browsers drop cached copies whenever a file changes."""
-    import hashlib
-    return hashlib.sha1((OUT / fname).read_bytes()).hexdigest()[:8]
+def asset(stem: str) -> str:
+    """Files carry a content hash in their name, so browsers never show a stale cached copy."""
+    return next(OUT.glob(f"{stem}.*.svg")).name
 
 
 def pic(name: str, alt: str, width: str = "100%") -> str:
-    lt, dk = f"{name}-light.svg", f"{name}-dark.svg"
-    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/{lt}?v={ver(lt)}" />'
-            f'<img src="./assets/git/{dk}?v={ver(dk)}" width="{width}" alt="{esc(alt)}" /></picture>')
+    lt, dk = asset(f"{name}-light"), asset(f"{name}-dark")
+    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/{lt}" />'
+            f'<img src="./assets/git/{dk}" width="{width}" alt="{esc(alt)}" /></picture>')
 
 
 def readme() -> str:
@@ -711,7 +711,8 @@ def main() -> None:
         for i, (slug, a, b) in enumerate(LINKS):
             files["btn-" + slug] = button(a, b, i)
         for name, s in files.items():
-            (OUT / f"{name}-{theme}.svg").write_text(s, encoding="utf-8")
+            h = hashlib.sha1(s.encode("utf-8")).hexdigest()[:8]
+            (OUT / f"{name}-{theme}.{h}.svg").write_text(s, encoding="utf-8")
             total += len(s)
     (ROOT / "README.md").write_text(readme(), encoding="utf-8")
     print(f"{len(list(OUT.glob('*.svg')))} svgs, {total / 1024:.0f} KB total; README.md written")
