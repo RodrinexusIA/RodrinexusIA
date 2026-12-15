@@ -265,22 +265,7 @@ def hero(data: dict) -> str:
     global _avatar
     H = 330
     parts = []
-    if _avatar is None:
-        raw = urlopen(data["avatar"] + ("&" if "?" in data["avatar"] else "?") + "s=260").read()
-        _avatar = Image.open(io.BytesIO(raw)).convert("RGB")
-    N, pc, ps = 44, 6.6, 5.6
-    mask = subject_mask(_avatar, N)
-    lum = ImageOps.autocontrast(_avatar.convert("L").resize((N, N), Image.LANCZOS), cutoff=2)
-    px = lum.load()
-    cells = [(x, y) for y in range(N) for x in range(N) if mask[y][x]]
-    darks = sorted(1 - px[x, y] / 255 for x, y in cells)
-    th = [darks[int(len(darks) * f)] for f in (0.22, 0.45, 0.68, 0.88)]
-    random.shuffle(cells)
-    ax, ay = 4, 18
-    for k, (x, y) in enumerate(cells):
-        lv = 1 + sum((1 - px[x, y] / 255) > v for v in th)
-        d = 0.1 + (k / len(cells)) * 2.2
-        parts.append(f'<rect class="lit" x="{ax + x * pc:.1f}" y="{ay + y * pc:.1f}" width="{ps}" height="{ps}" rx="1" fill="{R(lv)}" style="animation-delay:{d:.2f}s"/>')
+    parts.append(cube(150, 168, 78))
     nx, ny, cell = 336, 34, 14.6
     word, t = pixel_word("RODRIGO", nx, ny, cell, 12.4, 0.2, (nx, ny - 10, 600, 130), spread=1.6)
     parts.append(word)
@@ -294,7 +279,80 @@ def hero(data: dict) -> str:
     parts.append(f'<g class="fade" style="animation-delay:{t2 + .5:.2f}s"><rect x="{nx}" y="{yy - 10}" width="10" height="10" rx="2" fill="{T["accent"]}"/>'
                  f'<text class="m" x="{nx + 18}" y="{yy}" font-size="12.5">{loc}</text></g>')
     parts.append(f'<rect class="blink" x="{nx + 22 + len(loc) * 7.53:.0f}" y="{yy - 11}" width="8" height="13" fill="{T["accent"]}"/>')
-    return svg(W, H, "\n".join(parts))
+    return svg(W, H, "\n".join(parts), cube.css)
+
+
+
+def cube(cx: float, cy: float, scale: float, n: int = 5, frames: int = 18, period: float = 4.2, start: float = 2.6) -> str:
+    """Voxel-style cube made of contribution squares: tiles pop in, then it spins for real.
+
+    Each rotation step is a pre-projected frame; CSS shows one frame at a time in a loop.
+    A cube repeats every 90 degrees, so the loop is seamless.
+    """
+    rng = random.Random(5)
+    side_tex = [[rng.choice([-1, 0, 0, 0, 1]) for _ in range(n)] for _ in range(n)]
+    q = [[rng.choice([-1, 0, 0, 1]) for _ in range(n)] for _ in range(n)]
+    top_tex = [[0] * n for _ in range(n)]
+    for i in range(n):  # 90-degree symmetric texture for the top face
+        for j in range(n):
+            top_tex[i][j] = max(q[i][j], q[j][n - 1 - i], q[n - 1 - i][n - 1 - j], q[n - 1 - j][i])
+    tilt = math.radians(28)
+    light = (-0.35, 0.75, 0.56)
+
+    def rot(p, th):
+        x, y, z = p
+        x, z = x * math.cos(th) + z * math.sin(th), -x * math.sin(th) + z * math.cos(th)
+        y, z = y * math.cos(tilt) - z * math.sin(tilt), y * math.sin(tilt) + z * math.cos(tilt)
+        return x, y, z
+
+    # faces: (origin, u axis, v axis, normal, texture)
+    faces = []
+    for k in range(4):
+        a = k * math.pi / 2
+        nx_, nz_ = math.sin(a), math.cos(a)
+        ux, uz = math.cos(a), -math.sin(a)
+        faces.append(((nx_ - ux, 1, nz_ - uz), (2 * ux, 0, 2 * uz), (0, -2, 0), (nx_, 0, nz_), side_tex))
+    faces.append(((-1, 1, -1), (2, 0, 0), (0, 0, 2), (0, 1, 0), top_tex))
+
+    def frame(th: float, intro: bool) -> str:
+        out = []
+        for org, u, v, nrm, tex in faces:
+            rn = rot(nrm, th)
+            if rn[2] <= 0.02:
+                continue
+            lam = max(0.0, sum(a * b for a, b in zip(rn, light)))
+            base = 2 + round(lam * 3.2)
+            for i in range(n):
+                for j in range(n):
+                    g = 0.09
+                    pts = []
+                    for du, dv in ((g, g), (1 - g, g), (1 - g, 1 - g), (g, 1 - g)):
+                        p3 = tuple(o + (i + du) / n * uu + (j + dv) / n * vv for o, uu, vv in zip(org, u, v))
+                        x, y, _ = rot(p3, th)
+                        pts.append(f"{cx + x * scale:.1f},{cy - y * scale:.1f}")
+                    lv = min(5, max(1, base + tex[i][j]))
+                    if intro:
+                        d = 0.15 + rng.random() * 2.1
+                        out.append(f'<polygon class="pop" points="{" ".join(pts)}" fill="{R(lv)}" style="animation-delay:{d:.2f}s"/>')
+                    else:
+                        out.append(f'<polygon points="{" ".join(pts)}" fill="{R(lv)}"/>')
+        return "".join(out)
+
+    th0 = math.radians(20)
+    parts = [f'<g class="cube-intro">{frame(th0, True)}</g>']
+    for f in range(frames):
+        th = th0 + (math.pi / 2) * f / frames
+        parts.append(f'<g class="cube-f" style="animation-delay:{start + period * f / frames:.3f}s">{frame(th, False)}</g>')
+    # floor shadow made of faint squares
+    for k in range(-6, 7):
+        w = 1 - abs(k) / 7
+        parts.append(f'<rect x="{cx + k * 13 - 4:.0f}" y="{cy + scale * 1.62:.0f}" width="8" height="4" rx="1" fill="{R(1)}" opacity="{0.25 + 0.6 * w:.2f}" class="fade" style="animation-delay:2s"/>')
+    pct = 100 / frames
+    css = (f".cube-intro{{animation:hideintro 0s linear {start:.2f}s forwards}}@keyframes hideintro{{to{{visibility:hidden}}}}"
+           f".cube-f{{visibility:hidden;animation:spin {period}s step-end infinite}}"
+           f"@keyframes spin{{0%{{visibility:visible}}{pct:.3f}%{{visibility:hidden}}100%{{visibility:hidden}}}}")
+    cube.css = css
+    return "".join(parts)
 
 
 ABOUT = ("I build AI systems over Brazilian court data, and I ship them to paying clients. I'm the founder and only "

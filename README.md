@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/hero-light.6d2b59c1.svg" /><img src="./assets/git/hero-dark.d15cfe26.svg" width="100%" alt="Rodrigo Fabrício Velozo · Founder &amp; Applied AI Engineer @ JURISCAN" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/hero-light.953330de.svg" /><img src="./assets/git/hero-dark.a3affe46.svg" width="100%" alt="Rodrigo Fabrício Velozo · Founder &amp; Applied AI Engineer @ JURISCAN" /></picture>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/metrics-light.b2e42bbb.svg" /><img src="./assets/git/metrics-dark.0abfa736.svg" width="100%" alt="60 court data indices, 2,200+ automated tests, 5 engine layers, 1 engineer" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/metrics-light.11c1cc4c.svg" /><img src="./assets/git/metrics-dark.c5769192.svg" width="100%" alt="60 court data indices, 2,200+ automated tests, 5 engine layers, 1 engineer" /></picture>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/stats-light.7e617115.svg" /><img src="./assets/git/stats-dark.265ea037.svg" width="100%" alt="GitHub stats and language breakdown" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/stats-light.d734035d.svg" /><img src="./assets/git/stats-dark.31403258.svg" width="100%" alt="GitHub stats and language breakdown" /></picture>
 </p>
 
 <p align="center">
