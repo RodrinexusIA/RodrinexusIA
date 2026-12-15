@@ -60,7 +60,7 @@ def R(i: int) -> str:
     return T["reds"][i]
 
 
-RM = "" if os.environ.get("PREVIEW_MOTION") else "@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}"
+RM = ""  # animations always run (reduced-motion fallback disabled on purpose)
 
 
 # ---------------------------------------------------------------- primitives
@@ -368,7 +368,6 @@ def stack() -> str:
         x, y = 4 + c * cw, 48 + r * ch
         d = 0.5 + i * 0.07
         parts.append(f'<g class="rise" style="animation-delay:{d:.2f}s">'
-                     f'<rect x="{x}" y="{y}" width="{cw - 10}" height="{ch - 12}" rx="8" fill="{T["chip"]}" stroke="{T["line"]}"/>'
                      f'{icon(slug, x + (cw - 10) / 2 - 14, y + 12, 28)}'
                      f'<text class="t" x="{x + (cw - 10) / 2}" y="{y + 60}" font-size="11" text-anchor="middle">{esc(label)}</text></g>')
     return svg(W, 48 + 2 * ch, "\n".join(parts))
@@ -388,11 +387,11 @@ def stats(data: dict) -> str:
         for j in range(n):
             lv = 5 if j == n - 1 else (4 if j >= n - 3 else 3 if j > n * .35 else 2)
             d = 0.4 + i * 0.15 + j * 0.045
-            for c in range(4):
+            for c in range(5):
                 parts.append(f'<rect class="pop" x="{x0 + c * cell}" y="{base - (j + 1) * cell}" width="{cell - 2}" height="{cell - 2}" rx="1.5" fill="{R(lv)}" style="animation-delay:{d:.2f}s"/>')
         d = 0.4 + i * 0.15 + n * 0.045
-        parts.append(f'<text class="t b fade" x="{x0 + 21}" y="{base - n * cell - 9}" font-size="14" text-anchor="middle" style="animation-delay:{d:.2f}s">{v:,}</text>')
-        parts.append(f'<text class="m" x="{x0 + 21}" y="{base + 18}" font-size="11" text-anchor="middle">{lab}</text>')
+        parts.append(f'<text class="t b fade" x="{x0 + 26}" y="{base - n * cell - 9}" font-size="14" text-anchor="middle" style="animation-delay:{d:.2f}s">{v:,}</text>')
+        parts.append(f'<text class="m" x="{x0 + 26}" y="{base + 18}" font-size="11" text-anchor="middle">{lab}</text>')
     skip = {"Dockerfile", "Shell", "PowerShell", "Batchfile", "Mako", "Procfile", "Makefile"}
     langs = {k: v for k, v in data["langs"].items() if k not in skip}
     tot = sum(langs.values())

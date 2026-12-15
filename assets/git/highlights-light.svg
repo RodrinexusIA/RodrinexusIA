@@ -20,7 +20,7 @@ text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menl
 .draw{animation:draw 1.2s ease-out both}
 @keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
 
-@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+
 </style>
 <rect class="pop" x="4" y="15" width="11" height="11" rx="2" fill="#d81e27" style="animation-delay:0.00s"/><text class="t b fade" x="24" y="26" font-size="16" style="animation-delay:0.00s">highlights</text><clipPath id="ty32"><rect x="134.0" y="12.2" width="0" height="18.8"><animate attributeName="width" values="0.0;7.5;15.0;22.6;30.1;37.6;45.1;52.7;60.2;67.7;75.2;82.8;90.3;97.8;105.3;112.9;120.4;127.9;135.4;143.0;150.5;158.0;165.5;173.1;180.6;188.1;195.6;203.2;210.7;218.2;225.7;233.3;240.8;248.3;288.3" dur="0.82s" begin="0.25s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="135.0" y="26" font-size="12.5" font-weight="400" fill="#59636e" clip-path="url(#ty32)">grep -r 'in production' juriscan/</text>
 <g class="rise" style="animation-delay:0.40s"><rect x="4" y="46" width="231" height="150" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="201" y="59" width="6" height="6" rx="1" fill="#f2555c"/><rect x="210" y="59" width="6" height="6" rx="1" fill="#d81e27"/><rect x="219" y="59" width="6" height="6" rx="1" fill="#a0121a"/><text class="a b" x="18" y="68" font-size="10.5">SCORING</text><text class="t b" x="18" y="92" font-size="14">Explained score</text><text class="s" x="18" y="116" font-size="11.3">Ranks every case and shows the</text><text class="s" x="18" y="133" font-size="11.3">factors behind the number.</text><text class="m" x="18" y="182" font-size="10.8">→ Auditable by legal buyers</text></g>
