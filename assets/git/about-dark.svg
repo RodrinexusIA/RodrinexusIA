@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="465" viewBox="0 0 960 465" role="img">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace}
+.t{fill:#e6edf3}.m{fill:#7d8590}.s{fill:#c9d1d9}.a{fill:#ff3b44}
+.b{font-weight:700}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .42s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.fade{opacity:0;animation:fade .7s ease-out both}
+@keyframes fade{to{opacity:1}}
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide{opacity:0;animation:slide .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.lit{opacity:0;animation:lit .9s ease-out both}
+@keyframes lit{0%{opacity:0;fill:#3d0b0e}45%{opacity:1;fill:#6b1016}100%{opacity:1}}
+.fly{opacity:0;animation:fly 1.5s cubic-bezier(.2,.75,.25,1) both}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:none}}
+.draw{animation:draw 1.2s ease-out both}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect class="pop" x="4" y="15" width="11" height="11" rx="2" fill="#ff3b44" style="animation-delay:0.00s"/><text class="t b fade" x="24" y="26" font-size="16" style="animation-delay:0.00s">about</text><clipPath id="ty2"><rect x="85.5" y="12.2" width="0" height="18.8"><animate attributeName="width" values="0.0;7.5;15.0;22.6;30.1;37.6;45.1;52.7;60.2;67.7;75.2;82.8;90.3;97.8;105.3;112.9;120.4;127.9;135.4;143.0;150.5;158.0;165.5;173.1;180.6;188.1;195.6;203.2;210.7;218.2;225.7;233.3;240.8;248.3;255.8;263.4;270.9;278.4;285.9;293.5;301.0;308.5;316.0;323.6;331.1;338.6;346.1;353.7;361.2;368.7;376.2;383.8;423.8" dur="1.27s" begin="0.25s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="86.5" y="26" font-size="12.5" font-weight="400" fill="#7d8590" clip-path="url(#ty2)">git log --graph --oneline   # latest: November 2026</text>
+<text class="s fade" x="4" y="54" font-size="12.6" style="animation-delay:0.40s">I build AI systems over Brazilian court data, and I ship them to paying clients. I'm the founder and only</text>
+<text class="s fade" x="4" y="74" font-size="12.6" style="animation-delay:0.52s">engineer of JURISCAN, an intelligence platform for court-ordered government debts (precatórios and RPVs). It</text>
+<text class="s fade" x="4" y="94" font-size="12.6" style="animation-delay:0.64s">reads 60 public DataJud/CNJ indices (27 state, 6 federal, 24 labor and 3 superior courts), matches each case to</text>
+<text class="s fade" x="4" y="114" font-size="12.6" style="animation-delay:0.76s">a buyer's investment thesis, and delivers an explained score through a CRM, exports and a B2B REST API. I</text>
+<text class="s fade" x="4" y="134" font-size="12.6" style="animation-delay:0.88s">designed and built it end to end: data pipeline, AI layer, agents, backend, frontend, billing, security and</text>
+<text class="s fade" x="4" y="154" font-size="12.6" style="animation-delay:1.00s">deploy.</text>
+<line class="draw" x1="14" y1="198" x2="14" y2="441" stroke="#e01f28" stroke-width="2.4" stroke-dasharray="243" style="--l:243px;animation-duration:2.20s;animation-delay:1.32s"/>
+<rect class="pop" x="8" y="192" width="12" height="12" rx="2.5" fill="#0d1117" stroke="#e01f28" stroke-width="2.2" style="animation-delay:1.32s"/>
+<text class="slide" x="36" y="202.5" font-size="12.5" style="animation-delay:1.37s"><tspan class="m">a1f9e02  </tspan><tspan class="a b">(HEAD → main) </tspan><tspan class="t b">golden set for engine metrics: client, official and staff claims</tspan></text>
+<rect class="pop" x="8.5" y="219.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:1.54s"/>
+<text class="slide" x="36" y="229.5" font-size="12.5" style="animation-delay:1.59s"><tspan class="m">7c3d5b1  </tspan><tspan class="t b">independent auditor blocks lot approval before any paid lookup</tspan></text>
+<rect class="pop" x="8.5" y="246.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:1.76s"/>
+<text class="slide" x="36" y="256.5" font-size="12.5" style="animation-delay:1.81s"><tspan class="m">e48a0c7  </tspan><tspan class="t b">opportunity engine: conversion score + contact outcome tracking</tspan></text>
+<rect class="pop" x="8.5" y="273.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:1.98s"/>
+<text class="slide" x="36" y="283.5" font-size="12.5" style="animation-delay:2.03s"><tspan class="m">52bd916  </tspan><tspan class="t b">operator agent: read-only plan, human approval, spend caps</tspan></text>
+<rect class="pop" x="8.5" y="300.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:2.20s"/>
+<text class="slide" x="36" y="310.5" font-size="12.5" style="animation-delay:2.25s"><tspan class="m">9f07ac3  </tspan><tspan class="t b">official sources: TRF1, TRF3, TRF5, TJRJ, TJRS, TJBA, TJES</tspan></text>
+<rect class="pop" x="8.5" y="327.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:2.42s"/>
+<text class="slide" x="36" y="337.5" font-size="12.5" style="animation-delay:2.47s"><tspan class="m">3ae6d48  </tspan><tspan class="t b">"paid but not withdrawn" triage from official payment data</tspan></text>
+<rect class="pop" x="8.5" y="354.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:2.64s"/>
+<text class="slide" x="36" y="364.5" font-size="12.5" style="animation-delay:2.69s"><tspan class="m">c25f1e8  </tspan><tspan class="t b">direct link from every case to the court's own system</tspan></text>
+<rect class="pop" x="8.5" y="381.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:2.86s"/>
+<text class="slide" x="36" y="391.5" font-size="12.5" style="animation-delay:2.91s"><tspan class="m">8e1d3a2  </tspan><tspan class="t b">new institutional site with engineering and security pages</tspan></text>
+<rect class="pop" x="8.5" y="408.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:3.08s"/>
+<text class="slide" x="36" y="418.5" font-size="12.5" style="animation-delay:3.13s"><tspan class="m">d61c2f0  </tspan><tspan class="t b">explained score over 60 DataJud/CNJ indices</tspan></text>
+<rect class="pop" x="8.5" y="435.5" width="11" height="11" rx="2" fill="#e01f28" style="animation-delay:3.30s"/>
+<text class="slide" x="36" y="445.5" font-size="12.5" style="animation-delay:3.35s"><tspan class="m">0b4e7a9  </tspan><tspan class="t b">init: founder &amp; only engineer of JURISCAN, Brasília</tspan></text>
+</svg>

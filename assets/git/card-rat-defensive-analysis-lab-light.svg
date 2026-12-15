@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="168" viewBox="0 0 470 168" role="img">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace}
+.t{fill:#1f2328}.m{fill:#59636e}.s{fill:#31373d}.a{fill:#d81e27}
+.b{font-weight:700}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .42s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.fade{opacity:0;animation:fade .7s ease-out both}
+@keyframes fade{to{opacity:1}}
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide{opacity:0;animation:slide .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.lit{opacity:0;animation:lit .9s ease-out both}
+@keyframes lit{0%{opacity:0;fill:#ffd3d5}45%{opacity:1;fill:#ff9ca1}100%{opacity:1}}
+.fly{opacity:0;animation:fly 1.5s cubic-bezier(.2,.75,.25,1) both}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:none}}
+.draw{animation:draw 1.2s ease-out both}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<g class="rise" style="animation-delay:0.20s"><rect x="1" y="1" width="468" height="166" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="424" y="18" width="7" height="7" rx="1.5" fill="#f2555c"/><rect x="435" y="18" width="7" height="7" rx="1.5" fill="#d81e27"/><rect x="446" y="18" width="7" height="7" rx="1.5" fill="#a0121a"/><rect x="18" y="20" width="11" height="13" rx="2" fill="none" stroke="#59636e" stroke-width="1.4"/><clipPath id="ty43"><rect x="37" y="15.5" width="0" height="22.5"><animate attributeName="width" values="0.0;9.0;18.1;27.1;36.1;45.1;54.2;63.2;72.2;81.3;90.3;99.3;108.4;117.4;126.4;135.4;144.5;153.5;162.5;171.6;180.6;189.6;198.7;207.7;216.7;225.7;234.8;274.8" dur="0.81s" begin="0.50s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="38.0" y="32" font-size="15" font-weight="700" fill="#d81e27" clip-path="url(#ty43)">rat-defensive-analysis-lab</text><g class="fade" style="animation-delay:1.31s"><rect x="283" y="19" width="54" height="18" rx="9" fill="none" stroke="#d1d9e0"/><text class="m" x="290" y="32" font-size="10.5">Public</text></g><text class="s fade" x="18" y="64" font-size="12" style="animation-delay:1.41s">Defensive lab for malware analysis and threat detection,</text><text class="s fade" x="18" y="83" font-size="12" style="animation-delay:1.51s">with YARA and Sigma rules.</text><g class="fade" style="animation-delay:1.76s"><circle cx="23" cy="144" r="5" fill="#d81e27"/><text class="t" x="33" y="148" font-size="11.5">YARA</text></g><g class="fade" style="animation-delay:1.86s"><circle cx="85" cy="144" r="5" fill="#f2555c"/><text class="t" x="95" y="148" font-size="11.5">Sigma</text></g><g class="fade" style="animation-delay:1.96s"><circle cx="154" cy="144" r="5" fill="#d81e27"/><text class="t" x="164" y="148" font-size="11.5">DFIR</text></g></g>
+</svg>

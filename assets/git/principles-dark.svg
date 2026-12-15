@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace}
+.t{fill:#e6edf3}.m{fill:#7d8590}.s{fill:#c9d1d9}.a{fill:#ff3b44}
+.b{font-weight:700}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .42s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.fade{opacity:0;animation:fade .7s ease-out both}
+@keyframes fade{to{opacity:1}}
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide{opacity:0;animation:slide .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.lit{opacity:0;animation:lit .9s ease-out both}
+@keyframes lit{0%{opacity:0;fill:#3d0b0e}45%{opacity:1;fill:#6b1016}100%{opacity:1}}
+.fly{opacity:0;animation:fly 1.5s cubic-bezier(.2,.75,.25,1) both}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:none}}
+.draw{animation:draw 1.2s ease-out both}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect class="pop" x="4" y="15" width="11" height="11" rx="2" fill="#ff3b44" style="animation-delay:0.00s"/><text class="t b fade" x="24" y="26" font-size="16" style="animation-delay:0.00s">how I work</text><clipPath id="ty11"><rect x="134.0" y="12.2" width="0" height="18.8"><animate attributeName="width" values="0.0;7.5;15.0;22.6;30.1;37.6;45.1;52.7;60.2;67.7;75.2;82.8;90.3;97.8;105.3;112.9;120.4;127.9;167.9" dur="0.42s" begin="0.25s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="135.0" y="26" font-size="12.5" font-weight="400" fill="#7d8590" clip-path="url(#ty11)">cat HOW_I_WORK.md</text>
+<rect class="pop" x="4" y="48" width="10" height="10" rx="2" fill="#e01f28" style="animation-delay:0.60s"/>
+<clipPath id="ty12"><rect x="23" y="43.7" width="0" height="19.5"><animate attributeName="width" values="0.0;7.8;15.7;23.5;31.3;39.1;47.0;54.8;62.6;70.4;78.3;86.1;93.9;101.7;109.6;117.4;125.2;133.0;140.9;148.7;156.5;164.3;172.2;212.2" dur="0.37s" begin="0.60s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="24.0" y="58" font-size="13" font-weight="700" fill="#e6edf3" clip-path="url(#ty12)">Evidence over opinion.</text>
+<text class="s fade" x="24" y="77" font-size="12.3" style="animation-delay:0.97s">A number without a source does not ship; engine changes come with before/after metrics.</text>
+<rect class="pop" x="4" y="94" width="10" height="10" rx="2" fill="#e01f28" style="animation-delay:1.22s"/>
+<clipPath id="ty13"><rect x="23" y="89.7" width="0" height="19.5"><animate attributeName="width" values="0.0;7.8;15.7;23.5;31.3;39.1;47.0;54.8;62.6;70.4;78.3;86.1;93.9;101.7;109.6;117.4;125.2;133.0;140.9;148.7;188.7" dur="0.32s" begin="1.22s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="24.0" y="104" font-size="13" font-weight="700" fill="#e6edf3" clip-path="url(#ty13)">Agents with brakes.</text>
+<text class="s fade" x="24" y="123" font-size="12.3" style="animation-delay:1.53s">Plan first, spend after approval, audit with code that did not build the result.</text>
+<rect class="pop" x="4" y="140" width="10" height="10" rx="2" fill="#e01f28" style="animation-delay:1.78s"/>
+<clipPath id="ty14"><rect x="23" y="135.7" width="0" height="19.5"><animate attributeName="width" values="0.0;7.8;15.7;23.5;31.3;39.1;47.0;54.8;62.6;70.4;78.3;86.1;93.9;101.7;109.6;117.4;125.2;133.0;140.9;180.9" dur="0.30s" begin="1.78s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="24.0" y="150" font-size="13" font-weight="700" fill="#e6edf3" clip-path="url(#ty14)">Privacy by design.</text>
+<text class="s fade" x="24" y="169" font-size="12.3" style="animation-delay:2.08s">LGPD, least privilege, audit trails, secrets out of git.</text>
+<rect class="pop" x="4" y="186" width="10" height="10" rx="2" fill="#e01f28" style="animation-delay:2.33s"/>
+<clipPath id="ty15"><rect x="23" y="181.7" width="0" height="19.5"><animate attributeName="width" values="0.0;7.8;15.7;23.5;31.3;39.1;47.0;54.8;62.6;70.4;78.3;86.1;93.9;101.7;109.6;117.4;125.2;133.0;140.9;148.7;156.5;164.3;172.2;180.0;187.8;227.8" dur="0.40s" begin="2.33s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="24.0" y="196" font-size="13" font-weight="700" fill="#e6edf3" clip-path="url(#ty15)">AI-assisted engineering.</text>
+<text class="s fade" x="24" y="215" font-size="12.3" style="animation-delay:2.73s">I run parallel coding agents for review, audits and research, and I own every merge.</text>
+<text class="m fade" x="4" y="246" font-size="12" style="animation-delay:2.98s">BR · Fundador e engenheiro de IA da JURISCAN: inteligência sobre precatórios e RPVs com dados oficiais do CNJ.</text>
+<text class="m fade" x="4" y="266" font-size="12" style="animation-delay:3.18s">Practicing English every day, feedback welcome.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="40" viewBox="0 0 960 40" role="img">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace}
+.t{fill:#e6edf3}.m{fill:#7d8590}.s{fill:#c9d1d9}.a{fill:#ff3b44}
+.b{font-weight:700}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .42s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.fade{opacity:0;animation:fade .7s ease-out both}
+@keyframes fade{to{opacity:1}}
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide{opacity:0;animation:slide .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.lit{opacity:0;animation:lit .9s ease-out both}
+@keyframes lit{0%{opacity:0;fill:#3d0b0e}45%{opacity:1;fill:#6b1016}100%{opacity:1}}
+.fly{opacity:0;animation:fly 1.5s cubic-bezier(.2,.75,.25,1) both}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:none}}
+.draw{animation:draw 1.2s ease-out both}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect class="pop" x="4" y="15" width="11" height="11" rx="2" fill="#ff3b44" style="animation-delay:0.00s"/><text class="t b fade" x="24" y="26" font-size="16" style="animation-delay:0.00s">connect</text><clipPath id="ty18"><rect x="104.89999999999999" y="12.2" width="0" height="18.8"><animate attributeName="width" values="0.0;7.5;15.0;22.6;30.1;37.6;45.1;52.7;60.2;67.7;75.2;82.8;90.3;97.8;105.3;112.9;120.4;127.9;135.4;143.0;150.5;190.5" dur="0.50s" begin="0.25s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="105.9" y="26" font-size="12.5" font-weight="400" fill="#7d8590" clip-path="url(#ty18)">ssh rodrigo@juriscan</text>
+</svg>

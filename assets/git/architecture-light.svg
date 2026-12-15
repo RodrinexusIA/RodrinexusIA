@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace}
+.t{fill:#1f2328}.m{fill:#59636e}.s{fill:#31373d}.a{fill:#d81e27}
+.b{font-weight:700}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .42s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.fade{opacity:0;animation:fade .7s ease-out both}
+@keyframes fade{to{opacity:1}}
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide{opacity:0;animation:slide .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.lit{opacity:0;animation:lit .9s ease-out both}
+@keyframes lit{0%{opacity:0;fill:#ffd3d5}45%{opacity:1;fill:#ff9ca1}100%{opacity:1}}
+.fly{opacity:0;animation:fly 1.5s cubic-bezier(.2,.75,.25,1) both}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:none}}
+.draw{animation:draw 1.2s ease-out both}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+.flow{opacity:0;animation:flow 1.6s linear infinite}@keyframes flow{0%{opacity:0;transform:translateX(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect class="pop" x="4" y="15" width="11" height="11" rx="2" fill="#d81e27" style="animation-delay:0.00s"/><text class="t b fade" x="24" y="26" font-size="16" style="animation-delay:0.00s">architecture</text><clipPath id="ty30"><rect x="153.39999999999998" y="12.2" width="0" height="18.8"><animate attributeName="width" values="0.0;7.5;15.0;22.6;30.1;37.6;45.1;52.7;60.2;67.7;75.2;82.8;90.3;97.8;105.3;112.9;120.4;127.9;135.4;143.0;150.5;158.0;165.5;173.1;180.6;188.1;195.6;203.2;210.7;218.2;225.7;233.3;240.8;248.3;255.8;263.4;303.4" dur="0.88s" begin="0.25s" fill="freeze" calcMode="discrete"/></rect></clipPath><text x="154.4" y="26" font-size="12.5" font-weight="400" fill="#59636e" clip-path="url(#ty30)">tree juriscan/ --source-to-decision</text>
+<text class="m fade" x="4" y="56" font-size="12.5" style="animation-delay:.4s">From public court data to an explained, auditable decision. Every field keeps its source.</text>
+<g class="rise" style="animation-delay:0.60s"><rect x="4.0" y="76" width="178" height="272" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text class="a b" x="16.0" y="100" font-size="10.5">01 · SOURCES</text><text class="t b" x="16.0" y="121" font-size="14">Public court data</text></g>
+<g class="slide" style="animation-delay:0.85s"><rect x="16.0" y="145" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="30.0" y="154" font-size="11.3">DataJud / CNJ API</text><text class="m" x="30.0" y="170" font-size="10.5">60 indices</text></g>
+<g class="slide" style="animation-delay:0.97s"><rect x="16.0" y="195" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="30.0" y="204" font-size="11.3">Official precatório lists</text><text class="m" x="30.0" y="220" font-size="10.5">TJs · TRFs</text></g>
+<g class="slide" style="animation-delay:1.09s"><rect x="16.0" y="245" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="30.0" y="254" font-size="11.3">Case movements &amp; capa</text><text class="m" x="30.0" y="270" font-size="10.5">origin + requisition</text></g>
+<g class="slide" style="animation-delay:1.21s"><rect x="16.0" y="295" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="30.0" y="304" font-size="11.3">Third-party legal data</text><text class="m" x="30.0" y="320" font-size="10.5">metered, budget-capped</text></g>
+<rect class="flow" x="183.0" y="206" width="4" height="4" fill="#a0121a" style="animation-delay:1.60s"/>
+<rect class="flow" x="183.0" y="212" width="4" height="4" fill="#d81e27" style="animation-delay:1.90s"/>
+<rect class="flow" x="183.0" y="218" width="4" height="4" fill="#f2555c" style="animation-delay:2.20s"/>
+<g class="rise" style="animation-delay:0.95s"><rect x="199.5" y="76" width="178" height="272" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text class="a b" x="211.5" y="100" font-size="10.5">02 · INGESTION</text><text class="t b" x="211.5" y="121" font-size="14">Capture pipeline</text></g>
+<g class="slide" style="animation-delay:1.20s"><rect x="211.5" y="145" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="225.5" y="154" font-size="11.3">Celery workers</text><text class="m" x="225.5" y="170" font-size="10.5">Redis broker · retries</text></g>
+<g class="slide" style="animation-delay:1.32s"><rect x="211.5" y="195" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="225.5" y="204" font-size="11.3">Buyer-thesis filters</text><text class="m" x="225.5" y="220" font-size="10.5">class · phase · value</text></g>
+<g class="slide" style="animation-delay:1.44s"><rect x="211.5" y="245" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="225.5" y="254" font-size="11.3">Dedup: one case, one read</text><text class="m" x="225.5" y="270" font-size="10.5">idempotent jobs</text></g>
+<g class="slide" style="animation-delay:1.56s"><rect x="211.5" y="295" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="225.5" y="304" font-size="11.3">PostgreSQL + lineage</text><text class="m" x="225.5" y="320" font-size="10.5">source on every field</text></g>
+<rect class="flow" x="378.5" y="206" width="4" height="4" fill="#a0121a" style="animation-delay:1.95s"/>
+<rect class="flow" x="378.5" y="212" width="4" height="4" fill="#d81e27" style="animation-delay:2.25s"/>
+<rect class="flow" x="378.5" y="218" width="4" height="4" fill="#f2555c" style="animation-delay:2.55s"/>
+<g class="rise" style="animation-delay:1.30s"><rect x="395.0" y="76" width="178" height="272" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text class="a b" x="407.0" y="100" font-size="10.5">03 · INTELLIGENCE</text><text class="t b" x="407.0" y="121" font-size="14">Scoring &amp; AI</text></g>
+<g class="slide" style="animation-delay:1.55s"><rect x="407.0" y="145" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="421.0" y="154" font-size="11.3">Explained score</text><text class="m" x="421.0" y="170" font-size="10.5">per-factor reasons</text></g>
+<g class="slide" style="animation-delay:1.67s"><rect x="407.0" y="195" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="421.0" y="204" font-size="11.3">Predictive engine</text><text class="m" x="421.0" y="220" font-size="10.5">anticipates issuances</text></g>
+<g class="slide" style="animation-delay:1.79s"><rect x="407.0" y="245" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="421.0" y="254" font-size="11.3">Opportunity engine</text><text class="m" x="421.0" y="270" font-size="10.5">conversion score 0–100</text></g>
+<g class="slide" style="animation-delay:1.91s"><rect x="407.0" y="295" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="421.0" y="304" font-size="11.3">JURIS IA (LLM)</text><text class="m" x="421.0" y="320" font-size="10.5">case reading · drafting</text></g>
+<rect class="flow" x="574.0" y="206" width="4" height="4" fill="#a0121a" style="animation-delay:2.30s"/>
+<rect class="flow" x="574.0" y="212" width="4" height="4" fill="#d81e27" style="animation-delay:2.60s"/>
+<rect class="flow" x="574.0" y="218" width="4" height="4" fill="#f2555c" style="animation-delay:2.90s"/>
+<g class="rise" style="animation-delay:1.65s"><rect x="590.5" y="76" width="178" height="272" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text class="a b" x="602.5" y="100" font-size="10.5">04 · AGENTS &amp; QA</text><text class="t b" x="602.5" y="121" font-size="14">Trust layer</text></g>
+<g class="slide" style="animation-delay:1.90s"><rect x="602.5" y="145" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="616.5" y="154" font-size="11.3">Operator agent</text><text class="m" x="616.5" y="170" font-size="10.5">plan → approve → run</text></g>
+<g class="slide" style="animation-delay:2.02s"><rect x="602.5" y="195" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="616.5" y="204" font-size="11.3">Independent auditor</text><text class="m" x="616.5" y="220" font-size="10.5">separate code path</text></g>
+<g class="slide" style="animation-delay:2.14s"><rect x="602.5" y="245" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="616.5" y="254" font-size="11.3">Golden set evals</text><text class="m" x="616.5" y="270" font-size="10.5">before/after metrics</text></g>
+<g class="slide" style="animation-delay:2.26s"><rect x="602.5" y="295" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="616.5" y="304" font-size="11.3">Curation integrity gates</text><text class="m" x="616.5" y="320" font-size="10.5">block before delivery</text></g>
+<rect class="flow" x="769.5" y="206" width="4" height="4" fill="#a0121a" style="animation-delay:2.65s"/>
+<rect class="flow" x="769.5" y="212" width="4" height="4" fill="#d81e27" style="animation-delay:2.95s"/>
+<rect class="flow" x="769.5" y="218" width="4" height="4" fill="#f2555c" style="animation-delay:3.25s"/>
+<g class="rise" style="animation-delay:2.00s"><rect x="786.0" y="76" width="178" height="272" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text class="a b" x="798.0" y="100" font-size="10.5">05 · DELIVERY</text><text class="t b" x="798.0" y="121" font-size="14">Where clients act</text></g>
+<g class="slide" style="animation-delay:2.25s"><rect x="798.0" y="145" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="812.0" y="154" font-size="11.3">Next.js CRM</text><text class="m" x="812.0" y="170" font-size="10.5">pipeline · dashboards</text></g>
+<g class="slide" style="animation-delay:2.37s"><rect x="798.0" y="195" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="812.0" y="204" font-size="11.3">B2B REST API</text><text class="m" x="812.0" y="220" font-size="10.5">API keys · quotas</text></g>
+<g class="slide" style="animation-delay:2.49s"><rect x="798.0" y="245" width="8" height="8" rx="1.5" fill="#d81e27"/><text class="t" x="812.0" y="254" font-size="11.3">Alerts &amp; e-mail</text><text class="m" x="812.0" y="270" font-size="10.5">daily · watchlists</text></g>
+<g class="slide" style="animation-delay:2.61s"><rect x="798.0" y="295" width="8" height="8" rx="1.5" fill="#f2555c"/><text class="t" x="812.0" y="304" font-size="11.3">Qualified exports</text><text class="m" x="812.0" y="320" font-size="10.5">spreadsheets · links</text></g>
+<text class="a b fade" x="4" y="372" font-size="10.5" style="animation-delay:2.6s">PLATFORM · CROSS-CUTTING</text>
+<g class="pop" style="animation-delay:2.80s"><rect x="4" y="384" width="132" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="13" y="393" width="6" height="6" rx="1" fill="#d81e27"/><text class="t" x="25" y="400" font-size="11">Security &amp; LGPD</text></g><g class="pop" style="animation-delay:2.90s"><rect x="145" y="384" width="159" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="154" y="393" width="6" height="6" rx="1" fill="#d81e27"/><text class="t" x="166" y="400" font-size="11">Audit log &amp; lineage</text></g><g class="pop" style="animation-delay:3.00s"><rect x="313" y="384" width="180" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="322" y="393" width="6" height="6" rx="1" fill="#d81e27"/><text class="t" x="334" y="400" font-size="11">Observability (Sentry)</text></g><g class="pop" style="animation-delay:3.10s"><rect x="502" y="384" width="139" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="511" y="393" width="6" height="6" rx="1" fill="#d81e27"/><text class="t" x="523" y="400" font-size="11">Billing &amp; quotas</text></g><g class="pop" style="animation-delay:3.20s"><rect x="650" y="384" width="139" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="659" y="393" width="6" height="6" rx="1" fill="#d81e27"/><text class="t" x="671" y="400" font-size="11">Docker · Railway</text></g><g class="pop" style="animation-delay:3.30s"><rect x="797" y="384" width="112" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0"/><rect x="806" y="393" width="6" height="6" rx="1" fill="#d81e27"/><text class="t" x="818" y="400" font-size="11">2,200+ tests</text></g>
+</svg>
