@@ -651,9 +651,16 @@ def button(label: str, sub: str, idx: int) -> str:
 
 
 # ---------------------------------------------------------------- README
+def ver(fname: str) -> str:
+    """Content hash in the URL, so browsers drop cached copies whenever a file changes."""
+    import hashlib
+    return hashlib.sha1((OUT / fname).read_bytes()).hexdigest()[:8]
+
+
 def pic(name: str, alt: str, width: str = "100%") -> str:
-    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/{name}-light.svg" />'
-            f'<img src="./assets/git/{name}-dark.svg" width="{width}" alt="{esc(alt)}" /></picture>')
+    lt, dk = f"{name}-light.svg", f"{name}-dark.svg"
+    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/{lt}?v={ver(lt)}" />'
+            f'<img src="./assets/git/{dk}?v={ver(dk)}" width="{width}" alt="{esc(alt)}" /></picture>')
 
 
 def readme() -> str:
