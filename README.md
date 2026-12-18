@@ -70,3 +70,12 @@
   <a href="https://www.juriscan.com.br"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/btn-website-light.dae20e50.svg" /><img src="./assets/git/btn-website-dark.32f90e3a.svg" width="32%" alt="juriscan.com.br" /></picture></a>
   <a href="https://github.com/RodrinexusIA/juriscan"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/git/btn-showcase-light.5e96ff6c.svg" /><img src="./assets/git/btn-showcase-dark.254c886e.svg" width="32%" alt="showcase" /></picture></a>
 </p>
+
+
+### O que eu construo
+
+Sou Rodrigo Fabrício Velozo, fundador e CTO da JURISCAN, plataforma brasileira de inteligência para originação de precatórios e RPVs. Construí sozinho, do desenho ao deploy, um motor que lê 60 índices do DataJud/CNJ, mais de 795 mil requisições de 16 tribunais, com 14 verificações cruzadas por crédito, score explicado, Espelho JURISCAN com fonte e data, API REST B2B e mais de 2.200 testes automatizados.
+
+Trabalho com WhatsApp Business API desde o início da API, integrações comerciais, agentes de IA treinados a partir das negociações que converteram, automações com n8n, pipelines de dados idempotentes com deduplicação e linhagem, infraestrutura e dados. Campeão de hackathon interno de bigtech de cibersegurança contra programadores sênior do Brasil. Stack: Python, FastAPI, Celery, PostgreSQL, Redis, Next.js, React, TypeScript, Docker, Railway, Sentry, LLMs e MCP.
+
+Aberto a projetos curtos e bem definidos: agente de IA no WhatsApp oficial, automação comercial, integração de API, pipeline de dados e resgate de sistema travado, sempre por marcos pagos.
